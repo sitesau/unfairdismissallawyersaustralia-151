@@ -1,0 +1,22 @@
+{
+  "wheel_id": 1138,
+  "structure": "umbrella",
+  "slug": "unfairdismissallawyersaustralia-151",
+  "project": "unfair-dismissal-lawyers-67468bb78623f4864bb8683601e2fd4a7d3605",
+  "parent_t1_ref": "unfairdismissallawyersaustralia-012",
+  "node_role": "buffer",
+  "money_target": "unfairdismissallawyersaustralia.com.au",
+  "primary_kw": "unfair dismissal lawyers",
+  "intended_url": "https://sitesau.github.io/unfairdismissallawyersaustralia-151/",
+  "tier": "T2",
+  "writeback_nonce": "85142ba95077c5a1",
+  "links": [
+    {
+      "target_url": "https://sites-e470-1.web.app/unfair-dismissal-lawyers-012/",
+      "anchor": "https://sites-e470-1.web.app/unfair-dismissal-lawyers-012/",
+      "rel": "follow",
+      "target_type": "cloud",
+      "anchor_type": "url"
+    }
+  ]
+}
